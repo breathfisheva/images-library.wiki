@@ -20,8 +20,7 @@ When Agile teams allow the backlog of reported bugs to grow organically, it can 
 #### Bug lifecycle 
 > FOR WORK FLOW
 <br/>
-The bug has different states in the Life Cycle. The Life cycle of the bug can be shown diagrammatically as follows:
-
+The bug has different states in the Life Cycle. The Life cycle of the bug can be shown diagrammatically as follows: <br/>
 <br/>
   
     We have 3 environments (dev, staging and production), I will recommend to choose staging environment to be 
