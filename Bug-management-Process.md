@@ -4,11 +4,11 @@
 
 For a better bug management, improve work effeciency on a Agile team. We should meet these 2 requirements:
 
-### 1.Make your bugs visible
+#### Make your bugs visible
 When we have many projects , and different projects have many bugs, some bug is in progress , some bugs in close and some bugs is deferrer. That's why we need a way to make our bugs visible, to make the bug management easier.
 
 
-### 2. Prioritize your bugs
+#### Prioritize your bugs
 
 When Agile teams allow the backlog of reported bugs to grow organically, it can spiral out of control and become completely unmanageable. That’s why it’s paramount to prioritize bugs, and do it the right way.
 
@@ -17,7 +17,7 @@ When Agile teams allow the backlog of reported bugs to grow organically, it can 
 
 > ## HOW
 
-### Bug lifecycle 
+#### Bug lifecycle 
 
 The bug has different states in the Life Cycle. The Life cycle of the bug can be shown diagrammatically as follows:
   
@@ -35,12 +35,12 @@ The bug has different states in the Life Cycle. The Life cycle of the bug can be
 
 <br/>
 
-### Bug labels
+#### Bug labels
 > FOR BUG PRIORITY
 <br/>
 for each bug we should add "bug" and priority ("block", "high", "low") labels. 
 
-### Github project 
+#### Github project 
 
 > FOR BUG VISUALIZATION
 <br/>
