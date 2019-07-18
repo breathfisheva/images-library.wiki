@@ -23,13 +23,13 @@ When Agile teams allow the backlog of reported bugs to grow organically, it can 
 The bug has different states in the Life Cycle. The Life cycle of the bug can be shown diagrammatically as follows: <br/>
 <br/>
   
-    We have 3 environments (dev, staging and production), I will recommend to choose staging environment to be 
-    feature test environment, because dev environment is not stable and have some features which will not release 
-    now.
+    We have 3 environments (dev, staging and production), I will recommend to choose staging 
+    environment to be feature test environment, because dev environment is not stable and 
+    have some features which will not release now.
 
-    but if we find bug on staging , Developers fix it, QA will verify on dev firstly then on staging environment. 
-    because verify few bugs cost less than deploy multiple times. (if you verify bug on staging and 
-    reopen it , then need deploy again for next round verify.)
+    but if we find bug on staging , Developers fix it, QA will verify on dev firstly then
+    on staging environment. because verify few bugs cost less than deploy multiple times. 
+    (if you verify bug on staging and reopen it , then need deploy again for next round verify.)
 
 <br/>
 
