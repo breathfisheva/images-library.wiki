@@ -21,6 +21,8 @@ When Agile teams allow the backlog of reported bugs to grow organically, it can 
 > FOR WORK FLOW
 <br/>
 The bug has different states in the Life Cycle. The Life cycle of the bug can be shown diagrammatically as follows:
+
+<br/>
   
     We have 3 environments (dev, staging and production), I will recommend to choose staging environment to be 
     feature test environment, because dev environment is not stable and have some features which will not release 
