@@ -1,19 +1,14 @@
 > ## WHY
-<br/>
-
-### benefits
-* be clear the bugs status at a glance (open/resolved/closed)
-* QA manage bugs easier 
-* brings the whole team together by providing better communication through chat interfaces, allows end users to report bugs and make feature requests directly on their applications, and, above all else, makes it easy to prioritize bugs and assign issues.
 
 <br/>
+
+For a better bug management, improve work effeciency
 
 ### 1.Make your bugs visible
+When we have many projects , and different projects have many bugs, some bug is in progress , some bugs in close and some bugs is deferrer. That's why we need a way to make our bugs visible, to make the bug management easier.
 
 
 ### 2. Prioritize your bugs
-
-<br/>
 
 When Agile teams allow the backlog of reported bugs to grow organically, it can spiral out of control and become completely unmanageable. That’s why it’s paramount to prioritize bugs, and do it the right way.
 
