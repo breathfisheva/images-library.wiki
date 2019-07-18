@@ -2,7 +2,7 @@
 
 <br/>
 
-For a better bug management, improve work effeciency
+For a better bug management, improve work effeciency on a Agile team. We should meet these 2 requirements:
 
 ### 1.Make your bugs visible
 When we have many projects , and different projects have many bugs, some bug is in progress , some bugs in close and some bugs is deferrer. That's why we need a way to make our bugs visible, to make the bug management easier.
