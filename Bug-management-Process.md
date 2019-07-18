@@ -5,7 +5,7 @@
 For a better bug management, improve work efficiency on an Agile team. We should meet these 2 requirements:
 
 #### Make your bugs visible
-When we have many projects , and different project have many bugs, some bug is in progress , some bugs in close and some bugs is deferrer. That's why we need a way to make our bugs visible, to make the bug management easier.
+When we have many projects , and different project have many bugs, some bug are in progress , some bugs are in close and some bugs are deferrer. So we need a way to make our bugs visible, make sure we are all clear about bug status at a glance.
 
 
 #### Prioritize your bugs
@@ -18,7 +18,8 @@ When Agile teams allow the backlog of reported bugs to grow organically, it can 
 > ## HOW
 
 #### Bug lifecycle 
-
+> FOR WORK FLOW
+<br/>
 The bug has different states in the Life Cycle. The Life cycle of the bug can be shown diagrammatically as follows:
   
     We have 3 environments (dev, staging and production), I will recommend to choose staging environment to be 
