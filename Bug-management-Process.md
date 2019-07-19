@@ -51,4 +51,4 @@ for each bug we should add "bug" and priority ("block", "high", "low") labels.
 * for qas: view/update all bugs and their status  
 * for pm/po/other: view all bugs' status , decide whether fix or deferrer
 
-![bug board](https://github.com/breathfisheva/images-library/blob/master/bug%20board.png?raw=true)
+![bug board](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-07-19%2011.06.40.png?raw=true)
