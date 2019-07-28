@@ -4,7 +4,6 @@
 
 you can create an OA QR code with different triggered activities:
       
-* with none triggered activities
 * with tags
 * with automatic messages
 * with OA template messages
