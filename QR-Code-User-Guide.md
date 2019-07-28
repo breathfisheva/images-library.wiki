@@ -51,7 +51,7 @@ When user scan the QR Code will receive an automatic message, we also can set cu
 
 * when user scan this QR Code and follow this OA , will see a automatic message
 
-![](https://github.com/breathfisheva/images-library/blob/master/webwxgetmsgimg1.jpeg?raw=true)
+<img src="https://github.com/breathfisheva/images-library/blob/master/webwxgetmsgimg1.jpeg?raw=true" width="500" hegiht="313" align=center />
 
 #### Create a QR Code with custom automatic message for tagged users
 
@@ -73,7 +73,7 @@ For tagged users, after scan the QR Code only can receive custom automatic messa
 
 * when user who is tagged scan this QR Code again , will see a custom automatic message
 
-![](https://github.com/breathfisheva/images-library/blob/master/1254674224.jpg?raw=true)
+<img src="https://github.com/breathfisheva/images-library/blob/master/1254674224.jpg?raw=true?raw=true" width="500" hegiht="313" align=center />
 
 ### Create an OA QR with OA template messages
 
@@ -97,7 +97,7 @@ We can send at most 5 OA template messages, and can set the delay time for each 
 
 * when user scan this QR Code and follow , will see an OA Template message automatically
 
-![](https://github.com/breathfisheva/images-library/blob/master/1085190475.jpg?raw=true)
+<img src="https://github.com/breathfisheva/images-library/blob/master/1085190475.jpg?raw=true" width="500" hegiht="313" align=center />
 
 ## How to create a MP QR Code
 
