@@ -1,0 +1,106 @@
+
+
+## How to create an OA QR code
+
+you can create an OA QR code with different triggered activities:
+      
+* with none triggered activities
+* with tags
+* with automatic messages
+* with OA template messages
+
+You can create an OA QR Code with none activities or with all activities.
+
+### Create a QR Code with none triggered activities
+
+* go to create QR Code page
+* input QR code name 
+* select QR Code type (OA)
+* click SAVE button
+
+![](https://github.com/breathfisheva/images-library/blob/master/nontrigger.png?raw=true)
+
+### Create a QR Code with tags
+
+When user scan this QR Code will be automatically be assigned tags
+
+* go to create QR Code page
+* input QR code name 
+* select QR Code type (OA)
+* turn on the "Assign Tags" option under "Triggered Activities" component
+* click the triangle to select the OMNI Tag(s)
+* click SAVE button
+
+![](https://github.com/breathfisheva/images-library/blob/master/Screen%20Shot%202019-07-28%20at%2010.08.16%20PM.png?raw=true)
+
+### Create a QR Code with automatic messages
+
+When user scan the QR Code will receive an automatic message, we also can set custom automatic message for user who already be tagged (that's means who have already scanned the QR code with same tags before.)
+
+##### Create a QR Code with automatic message for all users
+
+* go to create QR Code page
+* input QR code name 
+* select QR Code type (OA)
+* turn on "Send Message" option
+* click triangle to select Message Type 
+> for now we support "Text Message" , "Video Clip", "Audio Clip", "Article", "Image" and "Music".
+* input the message information
+* click SAVE button
+
+![](https://github.com/breathfisheva/images-library/blob/master/Screen%20Shot%202019-07-28%20at%2010.20.29%20PM.png?raw=true)
+
+#### Create a QR Code with custom automatic message for tagged users
+
+For tagged users, after scan the QR Code only can receive custom automatic message, won't be tagged again or receive the OA Template message.
+
+* go to create QR Code page
+* input QR code name 
+* select QR Code type (OA)
+* turn on the "Assign Tags" option and select the tag(s)
+* turn on "Send Message" option
+* click triangle to select Message Type 
+* input the message information
+* turn on "Already Tagged Message" option 
+* click triangle to select Message Type 
+* input the custom message information for tagged users
+* click SAVE button
+
+![](https://github.com/breathfisheva/images-library/blob/master/Screen%20Shot%202019-07-28%20at%2010.26.09%20PM.png?raw=true)
+
+### Create an OA QR with OA template messages
+
+When user scan the QR code will receive the OA template messages automatically. The OA template can be configured in the WeChat admin console. 
+
+We can send at most 5 OA template messages, and can set the delay time for each message.
+
+* go to create QR Code page
+* input QR code name 
+* select QR Code type (OA)
+* turn on the "Push OA template messages" option under "Triggered Activities" component
+* click the add button to add OA template message
+* choose the OA Template and input the information
+* select Message Link Type
+> for now, we support "URL", "NO LINK", "MP"
+* set the delay time (seconds)
+* can click Remove button to delete the template
+* click SAVE button
+
+![](https://github.com/breathfisheva/images-library/blob/master/Screen%20Shot%202019-07-28%20at%2010.37.14%20PM.png?raw=true)
+
+## How to create a MP QR Code
+
+When user scan a MP QR Code , they will be redirect to a Mini Program. 
+
+* go to create QR Code page
+* input QR code name 
+* select QR Code type (MP)
+* input the MP function page path
+* click SAVE button
+
+![](https://github.com/breathfisheva/images-library/blob/master/Screen%20Shot%202019-07-28%20at%2010.40.23%20PM.png?raw=true)
+
+
+
+
+
