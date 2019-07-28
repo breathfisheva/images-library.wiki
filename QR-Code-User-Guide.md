@@ -99,7 +99,23 @@ When user scan a MP QR Code , they will be redirect to a Mini Program.
 
 ![](https://github.com/breathfisheva/images-library/blob/master/Screen%20Shot%202019-07-28%20at%2010.40.23%20PM.png?raw=true)
 
+## How to manage all QR Codes
 
+Click Menu Social->QR, then will redirect to QR Code list page, in this page you can see and manage all QR Codes.
 
+* filter QR Code (Name filter / Type filter)
+* go to Create QR Code page
+* go to QR Code detail page
+
+![](https://github.com/breathfisheva/images-library/blob/master/Screen%20Shot%202019-07-28%20at%2010.48.38%20PM.png?raw=true)
+
+## How to see QR Code detail page
+
+On the QR Code list page, click one QR Code , then will redirect this QR Code detail page. In this page you can do:
+* see the QR Code detail information
+* clone this QR Code
+* edit this QR Code
+* delete this QR Code
+![](https://github.com/breathfisheva/images-library/blob/master/Screen%20Shot%202019-07-28%20at%2010.54.26%20PM.png?raw=true)
 
 
