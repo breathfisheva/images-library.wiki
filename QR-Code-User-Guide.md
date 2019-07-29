@@ -1,3 +1,31 @@
+---
+title: QR Codes
+---
+# QR Codes walk-through
+
+The QR Codes section will let you create and manage QR Codes pointing to either Wechat Official Account or Wechat Mini Program
+
+## QR code types
+
+Two types of QR codes are supported:
+
+- OA (Wechat Official Account), and
+- MP (Wechat Mini Program).
+
+### Official Account QR codes
+
+**OA QR codes** are meant to be scanned by the end-users, enable them to Open the OA and allow them to follow it.
+
+It can also;
+
+- automatically tag the user,
+- automatically apply a referrer (e.g. sales person) to the user's account, future purchases would then be assigned to them,
+- Have a custom welcome message on follow
+- Send a custom template message to any user that scans the QR code
+
+### Mini Progrem QR codes
+
+**MP QR codes** are meant to be scanned by the end-users, enable them to Open a Mini Program on a specific page.
 
 
 ## How to create an OA QR code
