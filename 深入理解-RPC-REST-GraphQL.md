@@ -15,4 +15,8 @@ javascript访问自己域的后台，通过soap来访问webservice来获取其�
 
 ## 作用
 
-soap是rpc的一种，rpc是一种
+无论是rpc还是rest或者graphql，最核心的作用都是和webservice交互，获取或者更改某些数据/资源。
+
+soap是rpc的一种，Remote Procedure Call）—远程过程调用，通过网络从webservice上请求服务。 
+
+那soap是怎样获取/更改数据的呢？
