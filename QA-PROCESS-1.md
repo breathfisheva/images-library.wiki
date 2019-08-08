@@ -64,7 +64,7 @@ The bug has different states in the Life Cycle. The Life cycle of the bug can be
 > FOR TRACK BUGS UPDATES
 <br/>
 
-sometimes the people will add comment under the bugs you created, and mention @you for confirming some information about this bug. In order to not miss this kind information, we can create use slack + email app to get the notifications. 
+sometimes the people will add comment under the bugs you created, and mention @you for confirming some information about this bug. In order to not miss this kind information, we can use slack + email app to get the notifications. 
 
 * create an email to receive the mention information on github
 * install email app on slack, and connect to your email address
@@ -78,6 +78,6 @@ this is an example:
 > FOR RELEASE PROGRESS
 <br/>
 
-we can use the milestone function to track different sprint issues.
+for a sprint , we will have many bugs, we need a way to let us know each sprint's bug list, and the bug fix status. Github's Milestone is a good choice.
 
 ![](https://github.com/breathfisheva/images-library/blob/master/milestone2.png?raw=true)
