@@ -97,11 +97,12 @@ This is an example:
 
 ## SUMMARY
 
-Let's go through the bug work workflow for 2 main scenario.
+Let's imagine our daily work for 2 main scenarios. When you come to the office and open you computer.
 
-#### General Daily Work
 
-* open you bug board, verify bugs on "WAIT TEST ON STG" and "WAIT TEST ON PRO" , and update bug status move back to "OPEN" or "CLOSED".
+#### General Work
+
+* open you bug board, verify bugs on "WAIT TEST ON STG" and "WAIT TEST ON PRO" , and update bug status (move back to "OPEN" or "CLOSED"). Then give a bug status summary to PM or teams(if necessary).
 
 * check the slack bug channel, see any updates on your bugs. reply if you're be mentioned.
 
@@ -109,7 +110,7 @@ Let's go through the bug work workflow for 2 main scenario.
 
 <br/>
 
-#### Sprint/Release flow
+#### Sprint/Release Work
 
 * check your Milestone, see the bug status and the sprint/release due day, if the fix speed is too slow, you should push developers to fix them / or let PM know the risk.
 
