@@ -118,4 +118,9 @@ Let's imagine our daily work for 2 main scenarios. When you come to the office a
 
 
 
+<details>
+<summary>Rules</summary>
 
+```
+lsjfl
+```
