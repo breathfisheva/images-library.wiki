@@ -1,4 +1,4 @@
-> ## WHY
+## WHY
 
 <br/>
 
@@ -15,7 +15,7 @@ When Agile teams allow the backlog of reported bugs to grow organically, it can 
 <br/>
 <br/>
 
-> ## HOW
+## HOW
 
 #### Bug lifecycle 
 > FOR WORK FLOW
@@ -64,15 +64,15 @@ The bug has different states in the Life Cycle. The Life cycle of the bug can be
 > FOR TRACK BUGS' UPDATES
 <br/>
 
-sometimes you will be mentioned on GitHub issue. if you not check your email , this kind message will be missed easily. But if we can receive this kind message on Slack, then you can be notified in time and won't miss them.
+sometimes you will be mentioned on GitHub issue. if you not check your email , this kind message will be ignored easily. But if we can receive this kind message on Slack, then you can be notified immediately.
 
-we can use slack + email app to get the GitHub mentioned notification.
+we can use **slack + email app** to get the GitHub mentioned notification.
 
 * create an email to receive the mention information on GitHub
 * create a channel on slack
 * install email app on slack, and connect to your email address
 
-this is an example:
+This is an example:
 
 ![](https://github.com/breathfisheva/images-library/blob/master/slack%20mention%20reminder2.png?raw=true) 
 
@@ -81,6 +81,16 @@ this is an example:
 > FOR RELEASE PROGRESS
 <br/>
 
-there will be many bugs in each sprint/release, these bugs is everywhere, we should have a way to let us know each sprint's bug list, and the bug fix status. For this scenario Github's Milestone is a good choice.
+There will be many bugs in each sprint/release, these bugs are everywhere, but for regression testing, we should pay an attention to these bugs. So we should have a sprint's/release's bug list. 
+
+For this scenario Github's Milestone is a good choice. We can use Milestone to link bugs to different sprint/release, and we also can know the bugs status.
+
+This is an example:
 
 ![](https://github.com/breathfisheva/images-library/blob/master/milestone2.png?raw=true)
+
+## SUMMARY
+
+
+
+
