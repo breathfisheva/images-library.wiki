@@ -99,7 +99,6 @@ This is an example:
 
 Let's imagine our daily work for 2 main scenarios. When you come to the office and open you computer.
 
-
 #### General Work
 
 * open you bug board, verify bugs on "WAIT TEST ON STG" and "WAIT TEST ON PRO" , and update bug status (move back to "OPEN" or "CLOSED"). Then give a bug status summary to PM or teams(if necessary).
