@@ -91,6 +91,22 @@ This is an example:
 
 ## SUMMARY
 
+#### General Flow
+
+* open you bug board, verify bugs on "WAIT TEST ON STG" and "WAIT TEST ON PRO" , and update bug status move back to "OPEN" or "CLOSED".
+
+* check the slack bug channel, see any updates on your bugs. reply if you're be mentioned.
+
+* test features and report bug (which should meet the requirements mentioned on "BUG CONTENT" part.)
+
+<br/>
+
+#### Sprint/Release flow
+
+* check your Milestone, see the bug status and the sprint/release due day, if the fix speed is too slow, you should push developers to fix them / or let PM know the risk.
+
+* while do regression testing in each sprint/release, pay attention to the bugs which belong to this sprint/release.
+
 
 
 
