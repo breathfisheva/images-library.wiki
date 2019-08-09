@@ -33,19 +33,19 @@ The bug has different states in the Life Cycle. The Life cycle of the bug can be
 
 <br/>
 
-#### Bug Properties
+#### Bug Contents
 > FOR BUG PRIORITY
 <br/>
 
-* use labels to add feature component , priority ("block", "high", "medium" and "low") and type(bug).
+* use GitHub labels for **feature component** , **priority** ("block", "high", "medium" and "low") and **issue type**(bug).
 * use projects to link bug to specified project board, then we can use the project board to track bugs.
-* we can add environment info to bug title (like [stg] [pro] ...), then we can know which environment has this bug at the first glance.
-* we should assign bug to developers and also assign to PM (because PM need track all issues about project he/she owned). 
+* add environment info to bug title (like [stg] [pro] ...), then we can know which environment has this bug at the first glance.
+* assign bug to developers and PM (dev fix bug and PM track all issues about project he/she owned). 
 * for the description, at least should have clear reproduce steps. sometimes need add test account and test os/device/browser info. if you can add some curl, brief analysis , that will be good.
 
 ![](https://github.com/breathfisheva/images-library/blob/master/bug%20properties2.png?raw=true)
 
-#### Github project 
+#### Github Project - Bug Board
 
 > FOR BUG VISUALIZATION
 <br/>
@@ -59,25 +59,28 @@ The bug has different states in the Life Cycle. The Life cycle of the bug can be
 <br/>
 <br/>
 
-#### SLACK + EMAIL + GITHUB
+#### SLACK + EMAIL + GITHUB - Notification 
 
-> FOR TRACK BUGS UPDATES
+> FOR TRACK BUGS' UPDATES
 <br/>
 
-sometimes the people will add comment under the bugs you created, and mention @you for confirming some information about this bug. In order to not miss this kind information, we can use slack + email app to get the notifications. 
+sometimes you will be mentioned on GitHub issue. if you not check your email , this kind message will be missed easily. But if we can receive this kind message on Slack, then you can be notified in time and won't miss them.
 
-* create an email to receive the mention information on github
+we can use slack + email app to get the GitHub mentioned notification.
+
+* create an email to receive the mention information on GitHub
+* create a channel on slack
 * install email app on slack, and connect to your email address
 
 this is an example:
 
 ![](https://github.com/breathfisheva/images-library/blob/master/slack%20mention%20reminder2.png?raw=true) 
 
-#### Milestone
+#### Milestone - For Sprint/Release list
 
 > FOR RELEASE PROGRESS
 <br/>
 
-for a sprint , we will have many bugs, we need a way to let us know each sprint's bug list, and the bug fix status. Github's Milestone is a good choice.
+there will be many bugs in each sprint/release, these bugs is everywhere, we should have a way to let us know each sprint's bug list, and the bug fix status. For this scenario Github's Milestone is a good choice.
 
 ![](https://github.com/breathfisheva/images-library/blob/master/milestone2.png?raw=true)
