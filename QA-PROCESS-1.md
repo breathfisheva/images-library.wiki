@@ -76,6 +76,9 @@ This is an example:
 
 ![](https://github.com/breathfisheva/images-library/blob/master/slack%20mention%20reminder2.png?raw=true) 
 
+<br/>
+<br/>
+
 #### Milestone - For Sprint/Release list
 
 > FOR RELEASE PROGRESS
@@ -89,9 +92,14 @@ This is an example:
 
 ![](https://github.com/breathfisheva/images-library/blob/master/milestone2.png?raw=true)
 
+<br/>
+<br/>
+
 ## SUMMARY
 
-#### General Flow
+Let's go through the bug work workflow for 2 main scenario.
+
+#### General Daily Work
 
 * open you bug board, verify bugs on "WAIT TEST ON STG" and "WAIT TEST ON PRO" , and update bug status move back to "OPEN" or "CLOSED".
 
