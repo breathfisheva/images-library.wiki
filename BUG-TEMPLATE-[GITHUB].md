@@ -6,14 +6,15 @@
 
 ## BUG TEMPLATE
 
-> Bug tile add the project environment
-> Add label "bug"
-> How to create a bug template refer to https://help.github.com/en/articles/creating-issue-templates-for-your-repository 
+1. Add bug tile add the project environment
+2. Add label "bug"
 
 ![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-12%2011.33.40.png?raw=true)
 
+> How to create a bug template refer to https://help.github.com/en/articles/creating-issue-templates-for-your-repository 
+
 ## EDIT BUG TEMPLATE
 
-You can edit the bug templates if you find a better way.
+You can edit the bug templates according to your requirements.
 
 ![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-12%2011.39.17.png)
