@@ -8,9 +8,14 @@
 
 ## BUG TEMPLATE
 
-* Add bug tile add the project environment
-* Add label "bug"
-* Add Test Env, Reproduce steps, Expected Results, Additional context (curl, brief analysis, test account)
+* Add the project environment info on bug title
+* Add label "bug" to mark this issue as bug type
+* Add other info:
+    * Test Env
+    * Reproduce steps
+    * Expected Results
+    * Additional context (like curl, brief analysis, test account)
+
 * Linked issues, some story may have many bugs, link these bugs to this story, or some bugs is the same rout cause. we should link them together.
 
 this is an example:
