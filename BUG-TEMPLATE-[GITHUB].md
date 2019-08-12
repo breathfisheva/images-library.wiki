@@ -18,7 +18,7 @@
 
 * Linked issues, some story may have many bugs, link these bugs to this story, or some bugs is the same rout cause. we should link them together.
 
-this is an example:
+**This Is An Example:**
 ![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-12%2014.17.25.png?raw=true)
 
 > How to create a bug template refer to https://help.github.com/en/articles/creating-issue-templates-for-your-repository 
@@ -27,6 +27,6 @@ this is an example:
 
 ## EDIT BUG TEMPLATE
 
-You can go to Code -> .github/ISSUE_TEMPLATE to edit the bug templates according to your requirements.
+You can go to **Code -> .github/ISSUE_TEMPLATE** to edit the bug templates according to your requirements.
 
 ![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-12%2011.39.17.png)
