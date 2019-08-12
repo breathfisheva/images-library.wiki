@@ -11,9 +11,10 @@
 * Add bug tile add the project environment
 * Add label "bug"
 * Add Test Env, Reproduce steps, Expected Results, Additional context (curl, brief analysis, test account)
+* Linked issues, some story may have many bugs, link these bugs to this story, or some bugs is the same rout cause. we should link them together.
 
 this is an example:
-![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-12%2011.33.40.png?raw=true)
+![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-12%2014.17.25.png?raw=true)
 
 > How to create a bug template refer to https://help.github.com/en/articles/creating-issue-templates-for-your-repository 
 
