@@ -5,7 +5,6 @@
 3. Standardizing.
 
 <br/>
-<br/>
 
 ## BUG TEMPLATE
 
@@ -13,15 +12,15 @@
 2. Add label "bug"
 3. Add Test Env, Reproduce steps, Expected Results, Additional context (curl, brief analysis, test account)
 
+this is an example:
 ![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-12%2011.33.40.png?raw=true)
 
 > How to create a bug template refer to https://help.github.com/en/articles/creating-issue-templates-for-your-repository 
 
 <br/>
-<br/>
 
 ## EDIT BUG TEMPLATE
 
-You can edit the bug templates according to your requirements.
+You can go to Code -> .github/ISSUE_TEMPLATE to edit the bug templates according to your requirements.
 
 ![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-12%2011.39.17.png)
