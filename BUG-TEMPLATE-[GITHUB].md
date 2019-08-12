@@ -4,6 +4,9 @@
 2. Reminder, in case of missing some important message for developers to debug.
 3. Standardizing.
 
+<br/>
+<br/>
+
 ## BUG TEMPLATE
 
 1. Add bug tile add the project environment
@@ -12,6 +15,9 @@
 ![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-12%2011.33.40.png?raw=true)
 
 > How to create a bug template refer to https://help.github.com/en/articles/creating-issue-templates-for-your-repository 
+
+<br/>
+<br/>
 
 ## EDIT BUG TEMPLATE
 
