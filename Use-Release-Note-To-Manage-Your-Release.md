@@ -54,6 +54,8 @@ For example, let your testers know that a change was made to feature ‘A’ and
 Include features that are not fully implemented or that are released with known errors. When applicable, let your tester know the workarounds for these issues.
 ```
 
+This is an Release Note created on Github:
+
 
 
 > About how to create release notes on Github, you can refer to https://help.github.com/en/articles/creating-releases
