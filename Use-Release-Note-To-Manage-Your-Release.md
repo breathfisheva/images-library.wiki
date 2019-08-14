@@ -19,29 +19,29 @@ In any given release, you could have bug fixes, new features, improvements, and 
 
 ## TEMPLATE
 
-A good release notes should include the following information
+A good release notes should include the following information:
 
-**A Build Identifier:** 
+**1. A Build Identifier:** 
 ```
 A build identifier helps a person keep track of what changes occurred in which release of the product.
 ```
 
-**New Functionality:**
+**2. New Functionality:**
 ```
 Include information on new features or functionality that you’ve added in this release.
 ```
 
-**Removed Functionality:**
+**3. Removed Functionality:**
 ```
 Detail the features or functionality that you’ve taken out in this release.
 ```
 
-**Fixes:**
+**4. Fixes:**
 ```
 Discuss any errors or bugs that have been fixed in this release and their ticket number.
 ```
 
-**Advice for Testers:**
+**5. Advice for Testers:**
 
 > if it is a external release notes, should remove this part. (External for the Client and End Users)
 
@@ -49,10 +49,11 @@ Discuss any errors or bugs that have been fixed in this release and their ticket
 For example, let your testers know that a change was made to feature ‘A’ and this may have a ripple effect through other features. This allows your testers to improve their testing efforts.
 ```
 
-**Outstanding Issues:**
+**6. Outstanding Issues:**
 ```
 Include features that are not fully implemented or that are released with known errors. When applicable, let your tester know the workarounds for these issues.
 ```
+<br/>
 
 This is an Release Note created on Github:
 ![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-14%2011.29.15.png?raw=true)
