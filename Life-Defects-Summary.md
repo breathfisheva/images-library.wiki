@@ -40,7 +40,7 @@ phase2:
 
 #### 5.Suggestions
 - priority the performance test cases related to DB(couchbase)/wechat.
-- go through all wechat limitations (like only can send 10000 notifications per time), and do stress testing to find a suitable limitation data , documented it.
+- go through all wechat limitations (like only can send 10000 notifications per time), documented it.
 - go through all apis which will need handle big data, define its limitation, and do stress testing to find a suitable limitation data , documented it.
 
 <br/>
