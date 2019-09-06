@@ -32,11 +32,11 @@ That’s not how it works, we can’t afford to receive and process that much da
 ### 4.Fixed
 
 phase1: 
-- for step '3' only send 5000 userids to scrm each time, then step '4' will only query 5000 userids from couchbase, when get responses (6) then send next 5000 userids to scrm.
+> for step '3' only send 5000 userids to scrm each time, then step '4' will only query 5000 userids from couchbase, when get responses (6) then send next 5000 userids to scrm.
 
 phase2:
-user jobqueue to control all tasks
-one task is from '1'-> '2' -> '3' -> '4' -> '5' -> '6' -> '7' -> '8' with 5000 data amount.
+> user jobqueue to control all tasks
+> one task is from '1'-> '2' -> '3' -> '4' -> '5' -> '6' -> '7' -> '8' with 5000 data amount.
 
 #### 5.Suggestions
 - priority the performance test cases related to DB(couchbase).
