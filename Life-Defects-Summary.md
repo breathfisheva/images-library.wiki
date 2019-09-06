@@ -23,6 +23,9 @@ cannot send OA artcles
 sending more than 140000+ users(as many as got from omni-tag) to scrm each time, with a pagination parameter to have scrm return 5000, which is meaningless.
 That’s not how it works, we can’t afford to receive and process that much data for any endpoint, even wechat.
 
+![](https://www.dropbox.com/s/107818ttil2dfyd/Screenshot%202019-09-06%2018.12.39.png?dl=0)
+
+
 #### 3.Suggestions
 - priority the performance test cases related to DB(couchbase).
 - go through all wechat limitations (like only can send 10000 notifications per time), and documented it.
