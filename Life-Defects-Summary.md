@@ -39,8 +39,8 @@ phase2:
 > one task is from '1'-> '2' -> '3' -> '4' -> '5' -> '6' -> '7' -> '8' with 5000 data amount.
 
 #### 5.Suggestions
-- priority the performance test cases related to DB(couchbase).
-- go through all wechat limitations (like only can send 10000 notifications per time), and documented it.
-- go through all apis which will need handle big data, define its limitation, and documented it.
+- priority the performance test cases related to DB(couchbase)/wechat.
+- go through all wechat limitations (like only can send 10000 notifications per time), and do stress testing to find a suitable limitation data , documented it.
+- go through all apis which will need handle big data, define its limitation, and do stress testing to find a suitable limitation data , documented it.
 
 
