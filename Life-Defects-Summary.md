@@ -7,6 +7,13 @@ Frontend issue ,  frontend should not send “missingTags”  to backend when ed
 #### 2.Why not find this life defects on smoke testing:
 Missing testing this scenario
 
+#### 3.Suggestions
+- define the smoke test cases
+- recording all life defects
+
+<br/>
+<br/>
+
 ## LIFE DEFECTS 2
 
 #### 1.Description
@@ -17,7 +24,8 @@ sending more than 140000+ users(as many as got from omni-tag) to scrm each time,
 That’s not how it works, we can’t afford to receive and process that much data for any endpoint, even wechat.
 
 #### 3.Suggestions
-- the performance issue is likely on Database and 
-
+- priority the performance test cases related to DB(couchbase).
+- go through all wechat limitations (like only can send 10000 notifications per time), and documented it.
+- go through all apis which will need handle big data, define its limitation, and documented it.
 
 
