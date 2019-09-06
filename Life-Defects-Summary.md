@@ -43,4 +43,18 @@ phase2:
 - go through all wechat limitations (like only can send 10000 notifications per time), and do stress testing to find a suitable limitation data , documented it.
 - go through all apis which will need handle big data, define its limitation, and do stress testing to find a suitable limitation data , documented it.
 
+## Whole developer flow Suggestions
+
+- have a release notes for each release
+
+#### for external:
+   - new features
+   - known issues
+   - fix bugs list
+
+#### for internal:
+   - each component version
+   - mistakes make during this release
+
+
 
