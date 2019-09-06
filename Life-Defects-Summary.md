@@ -29,7 +29,7 @@ That’s not how it works, we can’t afford to receive and process that much da
 - 3   : send all userids to scrm (20w)
 - 4   : scrm query 20w data from couchbase, the couchbase cannot handle so many data, so have timeout error.
 
-### 4.Fixed
+#### 4.Fixed
 
 phase1: 
 > for step '3' only send 5000 userids to scrm each time, then step '4' will only query 5000 userids from couchbase, when get responses (6) then send next 5000 userids to scrm.
