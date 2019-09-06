@@ -49,7 +49,7 @@ phase2:
 
 ## Whole developer flow Suggestions
 
-- have a release notes for each release
+have a release notes for each release
 
 #### for external:
    - new features
