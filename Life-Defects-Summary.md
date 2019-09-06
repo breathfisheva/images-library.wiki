@@ -25,8 +25,20 @@ That’s not how it works, we can’t afford to receive and process that much da
 
 ![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-09-06%2018.12.39.png)
 
+- 1&2 : notification get all userids from tags component (20w)
+- 3   : send all userids to scrm (20w)
+- 4   : scrm query 20w data from couchbase, the couchbase cannot handle so many data, so have timeout error.
 
-#### 3.Suggestions
+### 4.Fixed
+
+phase1: 
+- for step '3' only send 5000 userids to scrm each time, then step '4' will only query 5000 userids from couchbase, when get responses (6) then send next 5000 userids to scrm.
+
+phase2:
+user jobqueue to control all tasks
+one task is from '1'-> '2' -> '3' -> '4' -> '5' -> '6' -> '7' -> '8' with 5000 data amount.
+
+#### 5.Suggestions
 - priority the performance test cases related to DB(couchbase).
 - go through all wechat limitations (like only can send 10000 notifications per time), and documented it.
 - go through all apis which will need handle big data, define its limitation, and documented it.
