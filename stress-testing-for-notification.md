@@ -15,13 +15,14 @@ so for notification component should reduct the send data amount, every time sen
 ## STRESS TEST & RESULTS
 ### Tests
 ```
-it'd be perfect if we can see the perf test of queryView vs queryView + getMulti, with key factors:
+1.it'd be perfect if we can see the perf test of queryView vs queryView + getMulti, with key factors:
 Number of documents
 Size of each documents
 Frequency of request
 This would help us understand when to use which way to handle query.
 
-we need to evaluate how many concurrency we can afford, ideally it’s be good to use same strategy as template msg
+2.we need to evaluate how many concurrency we can afford, ideally it’s be good to use same strategy as template msg
+
 ```
 - concurrency: `2`, `4` then `8`
 - fetch size: `1000`, `5000` and `10000`
