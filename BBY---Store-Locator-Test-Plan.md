@@ -3,11 +3,14 @@
 ##### 1.1 FEATURES SCOPE
 - Store Locator
 
-##### 1.2 DEVICES SCOPE
-- ?
+##### 1.2 COMPATIBILITY TEST SCOPE
+- Wechat version (WechatLib version)
+- System version ( Andaroid & iOS)
+- Device manufacture 
+> for unsupport wechat version or device show not support information
 
-#### 1.3 TEST ENVIRONMENT
-- 
+##### 1.3 TEST ENVIRONMENT
+- wechat 体验版
 
 <br/>
 <br/>
@@ -36,16 +39,9 @@ QA: Lucy
 <br/>
 
 ## 4 TEST NOTES
-1.兼容性问题：
-- android vs ios
-- xiaomi , huawei, iphone ... 
-- 微信版本号 
-- 基础库版本
-> 小程序的能力需要微信客户端来支撑，每一个基础库都只能在对应的客户端版本上运行，高版本的基础库对应的api不支持低版本，所以在使用这些新能力的时候需要做兼容。由于微信版本和基础库版本不是一一对应关系，且小程序api是基于各个基础库版本进行发布的，所以在测试过程中需要提前获悉当前基础库版本号。 vConsole->System->All 
-> 微信版本号需在6.3.27及以上，低于提示升级。
 
 2.缓存问题：
-- 用户本地缓存不能超过10MB
+> 用户本地缓存不能超过10MB
 > 使用小程序常碰到缓存问题，例如切换环境（线上线下互切）、cookie、发版、登陆等，简单粗暴的方法就是将小程序删掉重新进入即可。
 > 页面切换时，可能会将上一个页面的数据带到下一个页面展示，例如【主程序-红包需求】点击“未使用”先显示正确文案—》点击“已使用”或“已过期”—》点击“未使用”，文案却展示“已使用”和“未使用”的文案。此时可以给开发人员提bug，通过代码解决页面缓存问题
 > 对于账号切换、版本发布等带来的缓存，目前解决方法是简单粗暴的将小程序删掉，重新进入生效。
@@ -61,11 +57,20 @@ QA: Lucy
 > 小程序原生页面存在10层限制问题，即超过10层时便无法打开新页面，而业务流程或者访问形成闭环时，很容易陷入10层问题。
 
 
+## REFRENCE
 
-基础库（debug information查看）
-1. 
-
-
+##### 1 ISSUES
+> https://github.com/Wiredcraft/burberry/issues?q=is%3Aissue+is%3Aopen+label%3A%22Feature%3A+Store+Locator%22
+##### 2 DESIGN
+> https://app.zeplin.io/project/5b1e6a745e9932005f9ac551/dashboard
+##### 3 BUG BOARD
+> 
+##### 4 TEST CASES
+> https://docs.google.com/spreadsheets/d/12--Ies8f0gFb04bSmiU8Jwonz6vPZOUd1hOzYJ8s6OM/edit#gid=905437654  B Series sheet 
+##### 5 BUILD & DEPLOY
+> build image on http://10.10.1.12:8888  admin/`Kz3BAXI1Sro6`
+> build on https://pipelines-burberry.wiredcraft.cn/ `admin/loo5Lohc`
+> deploy on https://pipelines-burberry.wiredcraft.cn
 
 
 
