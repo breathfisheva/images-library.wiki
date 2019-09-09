@@ -68,8 +68,8 @@ QA: Lucy
 ##### 4 TEST CASES
 > https://docs.google.com/spreadsheets/d/12--Ies8f0gFb04bSmiU8Jwonz6vPZOUd1hOzYJ8s6OM/edit#gid=905437654  B Series sheet 
 ##### 5 BUILD & DEPLOY
-> build image on http://10.10.1.12:8888  admin/`Kz3BAXI1Sro6`
-> build on https://pipelines-burberry.wiredcraft.cn/ `admin/loo5Lohc`
+> build image on http://10.10.1.12:8888  admin/`Kz3BAXI1Sro6` <br/>
+> build on https://pipelines-burberry.wiredcraft.cn/ `admin/loo5Lohc` <br/>
 > deploy on https://pipelines-burberry.wiredcraft.cn
 
 
