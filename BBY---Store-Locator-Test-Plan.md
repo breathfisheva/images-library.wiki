@@ -1,13 +1,16 @@
 ## 1 TEST SCOPE
 
-#### 1.1 FEATURES SCOPE
+##### 1.1 FEATURES SCOPE
 - Store Locator
 
-#### 1.2 DEVICES SCOPE
+##### 1.2 DEVICES SCOPE
 - ?
 
-### 1.3 TEST ENVIRONMENT
+#### 1.3 TEST ENVIRONMENT
 - 
+
+<br/>
+<br/>
 
 ## 2 PROJECT TEAM
 PM : funzhuang
@@ -20,12 +23,19 @@ DEVOPS: Sunsong
 <br/>
 QA: Lucy 
 
-## TEST PREPARATION
+
+<br/>
+<br/>
+
+## 3 TEST PREPARATION
 2.qa需申请对应小程序体验者权限&开发者权限。
 3.小程序AppID，项目地址&名字
 4.明确小程序本次测试入口&版本。
 
-## TEST NOTES
+<br/>
+<br/>
+
+## 4 TEST NOTES
 1.兼容性问题：
 - android vs ios
 - xiaomi , huawei, iphone ... 
