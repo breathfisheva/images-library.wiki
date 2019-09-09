@@ -4,6 +4,10 @@
 - 1&2 : notification get all userids at one time from tags component (20w)
 - 3   : send all userids to scrm at one time (20w)
 - 4   : scrm query 20w data from couchbase, the couchbase cannot handle so many data, so have timeout error.
+- 7   : send all 20w data to wechat-connector
+- 8   : wechat-connector send 20w data to wechat, but wechat have 1000 limitation, will have error.
+
+so for notification component should reduct the send data amount, every time send smaller ammount. (like 5000 for step 3, 4, 5, 6 and 1000 for 7, 8.)
 
 <br/>
 <br/>
