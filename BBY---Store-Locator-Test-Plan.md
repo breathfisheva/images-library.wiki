@@ -31,9 +31,9 @@ QA: Lucy
 <br/>
 
 ## 3 TEST PREPARATION
-2.qa需申请对应小程序体验者权限&开发者权限。
-3.小程序AppID，项目地址&名字
-4.明确小程序本次测试入口&版本。
+3.1 permission for wechat 体验者权限&开发者权限
+3.2 wechat miniprogram AppId 
+3.3 make sure miniprogram test entrance&version
 
 <br/>
 <br/>
@@ -56,6 +56,8 @@ QA: Lucy
 6. 层级页面跳转
 > 小程序原生页面存在10层限制问题，即超过10层时便无法打开新页面，而业务流程或者访问形成闭环时，很容易陷入10层问题。
 
+<br/>
+<br/>
 
 ## REFRENCE
 
@@ -71,6 +73,7 @@ QA: Lucy
 > build image on http://10.10.1.12:8888  admin/`Kz3BAXI1Sro6` <br/>
 > build on https://pipelines-burberry.wiredcraft.cn/ `admin/loo5Lohc` <br/>
 > deploy on https://pipelines-burberry.wiredcraft.cn
-
+##### 6 PROJECT CODE
+> 
 
 
