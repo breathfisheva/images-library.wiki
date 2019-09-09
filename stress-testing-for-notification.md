@@ -22,6 +22,8 @@ so for notification component should reduct the send data amount, every time sen
   - light view + getMulti
   - getMulti + getMulti with new reverse lookup record (to be created)
 
+<br/>
+
 ### Results
 
 Test | 2 1000 | 2 5000 | 2 10000 | 4 1000 | 4 5000 | 4 10000 | 8 1000 | 8 5000 | 8 10000 
@@ -32,6 +34,8 @@ light view + getMulti | 3.6s 0.5rps | 16s 0rps | | 6.2s 0.7rps | 31s 0rps | | | 
 full getMulti | 310ms 6rps | 1.5s 1.3rps |3.6s 0.6rps | 590ms 7rps | 3s 1.1rps| 6.3s 0.6rps | 1.2s 7.3rps | 6.1s 1.3rps | 12s 0.6rps 8% fail 
 
 The results speak for themselves. **Full `getMulti` is faster by an order of magnitude. Other approaches are not suitable in any respect to sustain large scale.**
+
+<br/>
 
 ### Suggestions
 
