@@ -100,3 +100,7 @@ Notification-->JobQueue: Updated
 JobQueue->JobQueue: clean and close a job
 ```
 
+## HOW TO AVOID
+
+1. DB(couchbase) and Wechat is easily to be the limitation, so do stress testing priority these 2
+2. all api which will have chance to handle amount data, should have stress testing, have clear data limitation and timeout settings.
