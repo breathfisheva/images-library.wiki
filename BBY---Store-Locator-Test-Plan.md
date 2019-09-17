@@ -77,6 +77,8 @@ QA: Lucy
 > 
 ##### 7 TRANSLATION FILE
 > https://github.com/breathfisheva/images-library/blob/master/CHS%20Countries%20Data.rtf
+##### 8 API SPEC
+> https://github.com/Wiredcraft/burberry-store-locator-api/blob/master/docs/swagger.yml
 
 <br/>
 <br/>
