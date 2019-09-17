@@ -75,7 +75,8 @@ QA: Lucy
 > deploy on https://pipelines-burberry.wiredcraft.cn
 ##### 6 PROJECT CODE
 > 
-
+##### 7 TRANSLATION FILE
+> https://github.com/breathfisheva/images-library/blob/master/CHS%20Countries%20Data.rtf
 
 <br/>
 <br/>
