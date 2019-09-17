@@ -31,9 +31,9 @@ QA: Lucy
 <br/>
 
 ## 3 TEST PREPARATION
-3.1 permission for wechat 体验者权限&开发者权限
-3.2 wechat miniprogram AppId 
-3.3 make sure miniprogram test entrance&version
+> 3.1 permission for wechat 体验者权限&开发者权限
+> 3.2 wechat miniprogram AppId 
+> 3.3 make sure miniprogram test entrance&version
 
 <br/>
 <br/>
