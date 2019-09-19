@@ -11,17 +11,19 @@ we can find a stores list according to country/state/city.
 - Select Country/state, then click "确定“， then will list all the stores belong to this state.
 - Select Country/state/city, then click "确定“， then will list all the stores belong to this city.
 
+<br/>
+
 ## How to find nearby stores list
 
 we have 2 ways to find a nearby stores list if the Mini Program can get our location.
 
-### WAY1
+#### WAY1
 - Open the BBY Mini Program
 - Click "门店查询" on the bottom of the page
 - Click "允许" location permission, then can see the stores list show. 
 
 
-### WAY2
+#### WAY2
 - Open the BBY Mini Program
 - Click "门店查询" on the bottom of the page
 - Click "拒绝" location permission
@@ -30,12 +32,14 @@ we have 2 ways to find a nearby stores list if the Mini Program can get our loca
 - Click "前往授权" on the permission popup, and grant the permission
 - Click back button on the left-top corner, then can see the stores list show. 
 
+<br/>
 
 ## How to find global flagship
 - Open the BBY Mini Program
 - Click "门店查询" on the bottom of the page
 - Click "拒绝" location permission，then will show global flagship list.
 
+<br/>
 
 ## About the Store list
 
