@@ -1,3 +1,7 @@
+## Store Locator Walk-Through
+the store locator function will let you find the stores list according to the specific country/state/city, or find the nearby store list.
+
+<br/>
 
 ## How to find specific area stores list
 
