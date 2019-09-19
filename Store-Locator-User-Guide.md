@@ -38,10 +38,10 @@ we have 2 ways to find a nearby stores list if the Mini Program can get our loca
 
 <br/>
 
-## How to find global flagship
+## How to find global flagship store list
 - Open the BBY Mini Program
 - Click "门店查询" on the bottom of the page
-- Click "拒绝" location permission，then will show global flagship list.
+- Click "拒绝" location permission，then will show global flagship store list.
 
 <br/>
 
