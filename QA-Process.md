@@ -19,6 +19,9 @@
 #### PLACE
 Test cases store in ? (need define a place to put all test cases)
 
+#### CONTENT
+A test case should contains "Name, Summary, Steps, Test Importance, Status"
+
 #### WRITE GUIDLINE
 Test cases written in "BDD" (Behavior-Driven Development) test case style - Given X, When Y, Then Z 
    * Given means precondition
