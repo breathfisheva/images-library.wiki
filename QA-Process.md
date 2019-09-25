@@ -50,3 +50,10 @@ Test cases execute including 3 parts:
 QA/STG <br/>
 LIVE <br/>
 
+
+## 3 REVIEW TEST CASES
+*  Send test cases to PO/PM/DEV before review meeting
+*  Review test cases should focus on business logic, compatibility with old system, make sure not missing test cases, and whole team is in same page
+> can use xmind checkpoints to review test cases, instead of complex test cases , otherwise it will take a long time, and other people is hard to focus on so detail test cases
+
+
