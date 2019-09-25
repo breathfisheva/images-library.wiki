@@ -12,6 +12,38 @@
 1. considering testability (how to test and test cases)
 1. considering automation issues 
 
-##
+<br/>
 
+## Write Test Cases
+
+#### PLACE
+Test cases store in ? (need define a place to put all test cases)
+
+#### WRITE GUIDLINE
+Test cases written in "BDD" (Behavior-Driven Development) test case style - Given X, When Y, Then Z 
+   * Given means precondition
+   * When means action, if have series actions , can use And 
+   * Then means result, every step has an expected outcome, especially important in automation
+> precondition should be used only if necessary, e.g. "Run only on Firefox", otherwise can be left blank.
+
+#### STRUCTURE
+Test cases should be organized into Test Suites (folders) according to sub-features or categories
+
+#### EXECUTE
+Test cases execute including 3 parts:
+
+#### Executor 
+The person who will executor this test cases.
+
+#### Status
+* "In Design" if incomplete
+* "Ready for Review" when the test case is ready for test case review
+* "Pass" if the test case is pass
+* "Fail" if the test case is fail
+* "Block" if we cannot execute test cases when it is blocked 
+
+#### Environment
+* DEV
+* QA/STG
+* LIVE
 
