@@ -32,18 +32,18 @@ Test cases should be organized into Test Suites (folders) according to sub-featu
 #### EXECUTE
 Test cases execute including 3 parts:
 
-#### Executor 
-The person who will executor this test cases.
+* Executor 
+> The person who will executor this test cases.
 
-#### Status
-* "In Design" if incomplete
-* "Ready for Review" when the test case is ready for test case review
-* "Pass" if the test case is pass
-* "Fail" if the test case is fail
-* "Block" if we cannot execute test cases when it is blocked 
+* Status
+> "In Design" if incomplete <br/>
+"Ready for Review" when the test case is ready for test case review <br/>
+"Pass" if the test case is pass <br/>
+"Fail" if the test case is fail <br/>
+"Block" if we cannot execute test cases when it is blocked <br/>
 
-#### Environment
-* DEV
-* QA/STG
-* LIVE
+* Environment
+> DEV <br/>
+QA/STG <br/>
+LIVE <br/>
 
