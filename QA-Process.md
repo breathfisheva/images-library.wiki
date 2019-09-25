@@ -1,4 +1,4 @@
-## QA involvement during Planning Phase
+## 1 QA INVOLVED DURING PLANNING PHASE
 
 #### FOR FEATURES
 1. learn about features 
@@ -14,7 +14,7 @@
 
 <br/>
 
-## Write Test Cases
+## 2 WRITE TEST CASE
 
 #### PLACE
 Test cases store in ? (need define a place to put all test cases)
