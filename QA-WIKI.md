@@ -3,6 +3,7 @@
 * Work Process
    * [QA Process](https://github.com/breathfisheva/images-library/wiki/QA-Process)
    * [Test Report](https://github.com/breathfisheva/images-library/wiki/Test-Report)
+   * [How to use github to manage your project](https://github.com/breathfisheva/images-library/wiki/How-to-use-Github-to-manage-your-project)
 * Bugs
    * [Bug Management](https://github.com/breathfisheva/images-library/wiki/Bug-management-Process)
    * [Bug template](https://github.com/breathfisheva/images-library/wiki/BUG-TEMPLATE-%5BGITHUB%5D)
