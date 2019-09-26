@@ -9,7 +9,8 @@
 * Automation
    * [Automation Guide](https://github.com/breathfisheva/images-library/wiki/Automation-Guide)
    * [Code guideline](https://github.com/breathfisheva/images-library/wiki/Code-Standards)
-
+* Release  
+﻿   * [Use Release Note To Manage Release](https://github.com/breathfisheva/images-library/wiki/Use-Release-Note-To-Manage-Release)
 
 ### Tools
 * Jenkins
