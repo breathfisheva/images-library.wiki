@@ -8,10 +8,16 @@ We should consider the following issues when start Automation:
 
 <br/>
 
+## Automation Type
+
+
+<br/>
+
 ## Coding
 * Code store in git
 * Following the branch strategy
 
+<br/>
 
 ## Continuous Integration
 For automation CI we should consider the following issues:
