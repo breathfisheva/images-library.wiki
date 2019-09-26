@@ -32,8 +32,19 @@ To approach API testing:
 * Do Integration API testing
 > test the API and all its dependent APIs or functions. This also includes testing API response, the data it should return to another API or method and what happens if this API fails.
 * If a api will exist performance issue, we should considering do loading testing
-> 1. big concurrent testing 2.only one concurrent but with big data
+> 1. big concurrent testing 2.only one concurrent but with big data 
 * For some API, also need do security testing
+* Try to mock other components which we not aim to test
+
+#### For Unit Test
+The following guidelines describe how to write proper unit tests:
+* Unit tests have one assert per test.
+* Avoid if-statements in a unit test.
+> An if-statement in a test means the test is designed to do different things
+* Unit tests only “new()” the unit under test.
+* Unit tests do not contain hard-coded values unless they have a specific meaning.
+* Unit tests are stateless.
+> Nothing is worse than passing tests, and a broken application in production.
 
 <br/>
 <br/>
