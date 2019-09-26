@@ -36,7 +36,7 @@ A good release notes should include the following information:
 
 This is an Release Note created on Github:
 
-
+![](https://github.com/breathfisheva/images-library/blob/master/Screenshot 2019-08-14 11.29.15.png?raw=true)
 
 
 > About how to create release notes on Github, you can refer to https://help.github.com/en/articles/creating-releases
