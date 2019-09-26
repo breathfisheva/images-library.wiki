@@ -34,13 +34,16 @@
 <br/>
 
 ## Using Project To Manage The Project
-* PM responsible for putting stories/bugs to "Backlog" , "To Do" column。 help the issues on the "Blocked" column.
-* Dev take tasks from "Todo" 
-   * after finish add comments + move to "Ready for QA"  + change assignee to qa
-* QA take tasks from "Ready for QA" 
-   * if fixed, add comments and close tasks
-   * if not fixed, add comments and move to "ToDo" column and change assignee to dev
-   * if blocked , add comments and move to "Blocked" column
+* PM 
+> responsible for putting stories/bugs to "Backlog" , "To Do" column。 help the issues on the "Blocked" column.
+* Dev 
+> dev take tasks from "Todo" 
+> after finish add comments + move to "Ready for QA"  + change assignee to qa
+* QA 
+> take tasks from "Ready for QA" <br/>
+> if fixed, add comments and close tasks <br/>
+> if not fixed, add comments and move to "ToDo" column and change assignee to dev <br/>
+> if blocked , add comments and move to "Blocked" column<br/>
 
 > note: remember to add comments before you do any actions
 
