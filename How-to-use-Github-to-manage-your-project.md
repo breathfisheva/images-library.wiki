@@ -24,12 +24,10 @@
     <br/> when dev resolved bug , add comments and assign to qa
   > *  when close bug, should add comments before close it
 
-<br/>
 
 #### sample:
 <img src="https://user-images.githubusercontent.com/24584325/65679431-a716b200-e087-11e9-88c1-be2a2cdd7af0.png" width="500" align=center/>
 
-<br/>
 <br/>
 <br/>
 
