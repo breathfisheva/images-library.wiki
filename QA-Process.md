@@ -32,8 +32,17 @@ Test cases written in "BDD" (Behavior-Driven Development) test case style - Give
 #### STRUCTURE
 Test cases should be organized into Test Suites (folders) according to sub-features or categories
 
-#### EXECUTE
-Test cases execute including 3 parts:
+<br/>
+
+## 3 REVIEW TEST CASES
+*  Send test cases to PO/PM/DEV before review meeting
+*  Review test cases should focus on business logic, compatibility with old system, make sure not missing test cases, and whole team is in same page
+> on the test cases review meeting focus on the business logic, compabilities and missing test cases, no need to be too detail. just make sure whole team is in the same page.
+
+<br/>
+
+## 4 EXECUTE TEST CASES
+Test cases execute record should including 3 parts:
 
 * Executor 
 > The person who will executor this test cases.
@@ -52,9 +61,5 @@ LIVE <br/>
 
 <br/>
 
-## 3 REVIEW TEST CASES
-*  Send test cases to PO/PM/DEV before review meeting
-*  Review test cases should focus on business logic, compatibility with old system, make sure not missing test cases, and whole team is in same page
-> can use xmind checkpoints to review test cases, instead of complex test cases , otherwise it will take a long time, and other people is hard to focus on so detail test cases
 
 
