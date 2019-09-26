@@ -6,11 +6,12 @@ We should consider the following issues when start Automation:
 * reusable components
 * naming
 
+<br/>
 
 ## Git Process
 
 
-## CI
+## CI 
 * Tools:jenkins
 * considering integrate with testcases
 * Run the automation at the mid-night to avoid the peak (to lower the affect to the service)
@@ -19,4 +20,5 @@ We should consider the following issues when start Automation:
    * Run High Importance test cases every day
    * Run Medium Importance test cases every week
    * Run Low Importance test cases every month/release
+* Send test report to related people
 
