@@ -22,33 +22,28 @@ The problem is you ignored the reporting & evaluation phase in Test Management. 
 * Project information
   * project name
   * project summary
-* Test Cycle
+
+* Test Scope
+  * In Scope
+  * Out of Scope
+  * Items not tested
+    `Any items which are not tested due to any constraints/dependencies/restrictions`
+
+* Test Type
   * integration testing
   * system testing
   * user acceptance testing
-* Execute Summary
-  * % execute
-  * % not execute
-  * % failed
-  * % pass
-> provide reason for not execute test cases
+
+* Execute Result
+  * No. of test cases planned vs executed `should explain why there are some test case planned but not executed`
+  * No. of test cases passed/failed
+  * Bugs priority&status 
+  * Each modules bugs 
+
 * Detail
   * Bug list with bug detail 
 
+* Summary
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-https://www.guru99.com/how-test-reports-predict-the-success-of-your-testing-project.html
