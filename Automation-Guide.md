@@ -18,10 +18,10 @@ When decide what type of automation should do and how many features should autom
 * Stable - automation brings extra value
 * Likely to change - don't automate, you will spend more time maintaining (redoing) these tests.
 * Automated as many as possible is not correct, we should consider:
-1) Take all your test scripts (say, 100)
-2) Decide which are automatable (80)
-3) Sort them by priority (blockers, critical, minor)
-4) Automate the blockers and critical ones first (say, 20/80)
+    1. Take all your test scripts (say, 100)
+    1. Decide which are automatable (80)
+    1. Sort them by priority (blockers, critical, minor)
+    1. Automate the blockers and critical ones first (say, 20/80)
 
 <br/>
 
