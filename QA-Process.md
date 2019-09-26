@@ -69,9 +69,12 @@ Create the test report and send to the team member and stakeholder.
 
 ## 6 CHECK STATUS 
 Set multiple milestones to check test status, for the following scenarios should inform whole team to discuss:
-* there are many high level bugs
-* the dev is delay
-*  
+* Spend too much time on fixing critical bugs, which would need re-testing, will impact the release date.
+* Developers delays in delivering completed Test items will impact test timescale and release quality.
+* Some features cannot be testable on testing environment.
+* Unexpected dependencies between test items and service components, that need revision the test scenarios and related test cases.
+* Requirement changed( extend scope | function change)
+
 
 
 time
