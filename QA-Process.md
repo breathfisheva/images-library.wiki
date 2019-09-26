@@ -10,7 +10,7 @@
 
 #### FOR TEST
 1. considering testability (how to test and test cases)
-1. considering automation issues 
+1. considering automation issues
 
 <br/>
 
@@ -61,13 +61,7 @@ LIVE <br/>
 
 <br/>
 
-## 5 REPORT
-Create the test report and send to the team member and stakeholder.
-> more detail refer to Test Report doc
-
-<br/>
-
-## 6 CHECK STATUS 
+## 5 CHECK STATUS 
 Set multiple milestones to check test status, for the following scenarios should inform whole team to discuss:
 * Spend too much time on fixing critical bugs, which would need re-testing, will impact the release date.
 * Developers delays in delivering completed Test items will impact test timescale and release quality.
@@ -75,12 +69,15 @@ Set multiple milestones to check test status, for the following scenarios should
 * Unexpected dependencies between test items and service components, that need revision the test scenarios and related test cases.
 * Requirement changed( extend scope | function change)
 
+<br/>
 
-
-time
-risk-delay
+## 6 REPORT
+Create the test report and send to the team member and stakeholder.
+> more detail refer to Test Report doc
 
 <br/>
 
 ## 7 LIVE DEFECTS ANALYZE&REPORT
+Try to find the root cause of the live defect to avoid same issue in the future.
+> more detail refer to Live Defects Analyze Method doc
 
