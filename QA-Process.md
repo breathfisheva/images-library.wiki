@@ -65,3 +65,8 @@ LIVE <br/>
 generate the test report
 
 
+## 6 CHECK STATUS 
+time
+risk-delay
+
+
