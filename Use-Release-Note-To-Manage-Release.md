@@ -3,12 +3,16 @@ So if you are on a software development or testing team, do you ever find yourse
 
 Especially in Agile team, which means faster and more frequent releases, with more features being released, more bugs/improvements/ changes in general happening. You need to keep yourself in the loop with release notes.
 
+<br/>
+
 ## HOW
 There are some tips for writing release notes:
 #### 1.Provide Detail
 “Bug fixes and improvements” — this isn’t helpful. What was fixed? What was improved? Provide those details; your users want to know.
 #### 2.Keep Them Organized
 In any given release, you could have bug fixes, new features, improvements, and maybe even deprecated features. Therefore, organizing your release notes in a way that is easy to read allows your users to quickly scan your notes for what they’re looking for. Use headers, bullet points, and break things out into different sections.
+
+<br/>
 
 ## TEMPLATE
 A good release notes should include the following information:
@@ -35,8 +39,6 @@ A good release notes should include the following information:
 <br/>
 
 This is an Release Note created on Github:
-
-![](https://github.com/breathfisheva/images-library/blob/master/Screenshot 2019-08-14 11.29.15.png?raw=true)
-
+![](https://github.com/breathfisheva/images-library/blob/master/Screenshot%202019-08-14%2011.29.15.png)
 
 > About how to create release notes on Github, you can refer to https://help.github.com/en/articles/creating-releases
