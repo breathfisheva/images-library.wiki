@@ -1,3 +1,9 @@
+## 0 QA PROCESS SUMMARY
+![](https://github.com/breathfisheva/images-library/blob/master/%E8%B7%A8%E9%83%A8%E9%97%A8%E5%88%86%E9%98%B6%E6%AE%B5%E4%B8%9A%E5%8A%A1%E6%B5%81%E7%A8%8B%E5%9B%BE%EF%BC%88%E6%B3%B3%E9%81%93%E5%9B%BE-%E5%88%86%E9%98%B6%E6%AE%B5%EF%BC%89%E6%A8%A1%E6%9D%BF.png)
+
+<br/>
+<br/>
+
 ## 1 QA INVOLVED DURING PLANNING PHASE
 
 #### FOR FEATURES
