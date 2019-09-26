@@ -9,7 +9,19 @@ We should consider the following issues when start Automation:
 <br/>
 
 ## Automation Type
+When decide what type of automation should do and how many features should automated, we can take a look at these test pyramid, considering everything as shown below 
+<br/>
 
+<img src="https://user-images.githubusercontent.com/24584325/65664691-71b09b00-e06c-11e9-9804-69fc4bc111eb.png" width="300" align=center/>
+
+#### For UI Automation
+* Stable - automation brings extra value
+* Likely to change - don't automate, you will spend more time maintaining (redoing) these tests.
+* Automated as many as possible is not correct, we should consider:
+1) Take all your test scripts (say, 100)
+2) Decide which are automatable (80)
+3) Sort them by priority (blockers, critical, minor)
+4) Automate the blockers and critical ones first (say, 20/80)
 
 <br/>
 
