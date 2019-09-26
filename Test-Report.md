@@ -15,8 +15,7 @@ The problem is you ignored the reporting & evaluation phase in Test Management. 
 #### A good test report should be:
 * Should following standard template: it is easy to read when there are many project's test report
 * Clear: should be short and clear, focus on the main point
-* Detail: should provide detail information, otherwise the stakeholder cannot understand what's you said
-<br/>
+* Detail: should provide detail information, otherwise the stakeholder cannot understand what's you said <br/>
 `eg. if you just put 30 test cases not execute without detail, then the stakeholder will ask you why these 30 test cases not execute.`
 
 #### Contents of the test report
