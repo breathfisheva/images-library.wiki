@@ -62,15 +62,22 @@ LIVE <br/>
 <br/>
 
 ## 5 REPORT
-generate the test report
+Create the test report and send to the team member and stakeholder.
+> more detail refer to Test Report doc
 
 <br/>
 
 ## 6 CHECK STATUS 
+Set multiple milestones to check test status, for the following scenarios should inform whole team to discuss:
+* there are many high level bugs
+* the dev is delay
+*  
+
+
 time
 risk-delay
 
 <br/>
 
-## 7 LIVE DEFECTS ANALYZE
+## 7 LIVE DEFECTS ANALYZE&REPORT
 
