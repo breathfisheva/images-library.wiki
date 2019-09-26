@@ -23,6 +23,18 @@ When decide what type of automation should do and how many features should autom
     1. Sort them by priority (blockers, critical, minor)
     1. Automate the blockers and critical ones first (say, 20/80)
 
+#### For API Automation
+To approach API testing:
+* API doc
+> request format, response, error codes, resource, mandatory parameters, optional parameters, headers, etc. The doc can be maintained in various tools like Swagger which is open source.
+* Do functional API testing
+> if an API takes n parameters to get the response in which m are mandatory parameters and others are optional, then one test case should be to try different combinations of parameters and verify the response. Another test case might verify the headers and try to run API without passing authentication and verify the error code.
+* Do Integration API testing
+> test the API and all its dependent APIs or functions. This also includes testing API response, the data it should return to another API or method and what happens if this API fails.
+* If a api will exist performance issue, we should considering do loading testing
+> 1. big concurrent testing 2.only one concurrent but with big data
+* For some API, also need do security testing
+
 <br/>
 <br/>
 
