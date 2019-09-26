@@ -35,7 +35,8 @@
 
 ## Using Project To Manage The Project
 * PM 
-> responsible for putting stories/bugs to "Backlog" , "To Do" column。 help the issues on the "Blocked" column.
+> responsible for putting stories/bugs to "Backlog" <br/>
+> "To Do" column。 help the issues on the "Blocked" column.
 * Dev 
 > dev take tasks from "Todo" 
 > after finish add comments + move to "Ready for QA"  + change assignee to qa
