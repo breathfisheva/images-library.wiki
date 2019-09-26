@@ -48,3 +48,21 @@
 
 
 <img src="https://user-images.githubusercontent.com/24584325/65679799-666b6880-e088-11e9-9b50-c342818295d3.png" width="1000" align=center/>
+
+<br/>
+<br/>
+
+## Using github task list 
+We should update the task list after each scrum meeting
+
+To mark a task as complete, use [x]. <br/>
+` - [x] Finish my changes ` <br/>
+` - [ ] Push my commits to GitHub`  <br/>
+` - [ ] Open a pull request`  <br/>
+
+You can reorder task lists within a single comment by clicking to the left of a task's checkbox, dragging it to a new location, and dropping it. 
+
+<img src="https://help.github.com/assets/images/help/writing/task-list-reordered.gif" width="600" align=center/>
+
+
+## Keep all reference documents in one place
