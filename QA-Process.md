@@ -20,7 +20,7 @@
 
 <br/>
 
-## 2 WRITE TEST CASE
+## 2 WRITE TEST CASES
 
 #### PLACE
 Test cases store in ? (need define a place to put all test cases)
