@@ -24,6 +24,7 @@ When decide what type of automation should do and how many features should autom
     1. Automate the blockers and critical ones first (say, 20/80)
 
 <br/>
+<br/>
 
 ## Coding
 * Code store in git
