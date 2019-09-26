@@ -64,9 +64,13 @@ LIVE <br/>
 ## 5 REPORT
 generate the test report
 
+<br/>
 
 ## 6 CHECK STATUS 
 time
 risk-delay
 
+<br/>
+
+## 7 LIVE DEFECTS ANALYZE
 
