@@ -9,7 +9,8 @@ We should consider the following issues when start Automation:
 <br/>
 
 ## Coding
-
+* Code store in git
+* Following the branch strategy
 
 
 ## Continuous Integration
