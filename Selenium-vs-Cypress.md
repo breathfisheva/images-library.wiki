@@ -7,6 +7,10 @@ is outside of the browser and outside of the test code. They communicate through
 
 ![image](https://user-images.githubusercontent.com/24584325/66625718-05b36280-ec28-11e9-99d8-cbb8c42d3de3.png)
 
+##### example 
+<img src="https://user-images.githubusercontent.com/24584325/66632621-7ca62680-ec3b-11e9-9158-91d218e87814.png" width="600" />
+
+
 #### Cypress Basic Architecture
 Unlike the selenium , the cypress run in the browser in the Javascript runtime environment. so 
 - no need any network communication, which brings it to be "developer friendly test automation."
