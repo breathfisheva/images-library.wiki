@@ -44,7 +44,12 @@ selenium can be bundle with any framework/tool.
 If you want to make real UI automation you have to combine it with a unit testing framework or make your own runner; you may want to add assertions library or reporting one. 
 
 #### Cypress is a framework
-Cypress, on the other hand, is a complete framework. You install it and start writing tests. It includes Mocha, very famous JavaScript unit testing framework; Chai is assertions library; Chai-jQuery adds jQuery chainer methods to Chai; Sinon is famous JavaScript mocking library that provides mocks, stubs, and spies; Sinon-Chai brings Chai assertions on stubs and spies.
+Cypress, on the other hand, is a complete framework. You install it and start writing tests.It includes 
+- Mocha, very famous JavaScript unit testing framework; 
+- Chai is assertions library; 
+- Chai-jQuery adds jQuery chainer methods to Chai; 
+- Sinon is famous JavaScript mocking library that provides mocks, stubs, and spies; 
+- Sinon-Chai brings Chai assertions on stubs and spies.
 
 ## Programming language
 <img src="https://user-images.githubusercontent.com/24584325/66633317-23d78d80-ec3d-11e9-8d7d-cefa342ca3f6.png" width="600" />
