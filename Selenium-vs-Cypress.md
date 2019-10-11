@@ -14,10 +14,14 @@ Unlike the selenium , the cypress run in the browser in the Javascript runtime e
 
 <img src="https://user-images.githubusercontent.com/24584325/66626040-54153100-ec29-11e9-8134-a1527709665d.png" width="300" />
 
-## Synthetic vs native events
+## Synthetic vs Native Events
 #### Selenium
+support both synthetic events and native events.
 
 #### Cypress
 Cypress only supports synthetic events. Since it is running in the browser, Cypress allows the testing developers to test all the functions you can execute in the browser's JavaScript runtime.
+
+## Test Pyramid 
+
 
 reference: https://www.xenovation.com/blog/software-testing/cypress-vs-selenium
