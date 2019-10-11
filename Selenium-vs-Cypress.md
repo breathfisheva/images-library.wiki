@@ -38,6 +38,7 @@ API this scenario we won’t be able to test in reality.
 3. UI testing
 >  UI tests are the one executed against deployed, configured and working web application. They are slow and flaky, thus they are limited in number. 
 
-
+## Programming language
+<img src="https://user-images.githubusercontent.com/24584325/66633317-23d78d80-ec3d-11e9-8d7d-cefa342ca3f6.png" width="600" />
 
 reference: https://www.xenovation.com/blog/software-testing/cypress-vs-selenium
