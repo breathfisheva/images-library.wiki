@@ -22,6 +22,18 @@ support both synthetic events and native events.
 Cypress only supports synthetic events. Since it is running in the browser, Cypress allows the testing developers to test all the functions you can execute in the browser's JavaScript runtime.
 
 ## Test Pyramid 
+Selenium works in the UI part of the pyramid. Cypress is there as well, but Cypress is also very good in Integration tests and unit testing.
+
+<img src="https://user-images.githubusercontent.com/24584325/66632034-24baf000-ec3a-11e9-8373-f035e533ec05.png" width="500" />
+
+1. In the bottom are the unit tests. They are fast and test most of the functions in your code.
+2. Integration testing (API Testing)
+> Modern web applications process data from APIs. With integration testing, we want to be in control of this data.
+We want for e.g. to test how web application behaves when API returns an error. If we have stable and well-tested。 By stubbing the data web application works with it is possible to fully test the web application.
+API this scenario we won’t be able to test in reality.
+3. UI testing
+>  UI tests are the one executed against deployed, configured and working web application. They are slow and flaky, thus they are limited in number. 
+
 
 
 reference: https://www.xenovation.com/blog/software-testing/cypress-vs-selenium
