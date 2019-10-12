@@ -52,7 +52,7 @@ Cypress, on the other hand, is a complete framework. You install it and start wr
 - Sinon-Chai brings Chai assertions on stubs and spies.
 
 ## Programming language
-<img src="(https://user-images.githubusercontent.com/24584325/66696411-67de9700-ecfe-11e9-801e-952fe8771591.png" width="600" />
+<img src="https://user-images.githubusercontent.com/24584325/66696411-67de9700-ecfe-11e9-801e-952fe8771591.png" width="600" />
 
 ## 
 reference: https://www.xenovation.com/blog/software-testing/cypress-vs-selenium
