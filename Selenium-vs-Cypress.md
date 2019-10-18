@@ -1,9 +1,9 @@
 ## Architecture
 #### Selenium Basic Architecture
 
-The **browser webdriver** work as a server, 
-the **test code** and **browser webdriver** communicate using Json Wire Protocol through HTTP.  
-then the **browser webdriver** convert the code to the command which can be recognized by different **real browsers** and send the command to **real browsers ** through HTTP.
+The **browser webdriver** work as a server, <br/>
+the **test code** and **browser webdriver** communicate using Json Wire Protocol through HTTP.  <br/>
+then the **browser webdriver** convert the code to the command which can be recognized by different **real browsers** and send the command to **real browsers** through HTTP.
 
 ![image](https://user-images.githubusercontent.com/24584325/67061932-6694ea80-f194-11e9-9107-95745063452d.png)
 
@@ -12,8 +12,8 @@ then the **browser webdriver** convert the code to the command which can be reco
 
 
 #### Cypress Basic Architecture
-Unlike the selenium , the cypress run in the browser in the Javascript runtime environment. so 
-- no need any network communication, which brings it to be "developer friendly test automation."
+Unlike the selenium, the test code , application is both run in the browsers. so we can visit the real DOM elements directly, so:
+- no need any network communication, it will be more quick than selenium which brings it to be "developer friendly test automation."
 - as it run in the browser, so can do very unique DOM manipulate directly in the browser during testing.
 
 <img src="https://user-images.githubusercontent.com/24584325/66626040-54153100-ec29-11e9-8134-a1527709665d.png" width="300" />
