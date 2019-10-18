@@ -1,3 +1,14 @@
+[1. Step 1 Configuration](#step-1---config-ssh-config-file)  
+
+[2. Synthetic vs Native Events](#Synthetic-vs-Native-Events)
+
+
+
+## Step 1 - Config ssh config File
+
+## Step 2 - Intall Postgresql
+
+
 ## Architecture
 #### Selenium Basic Architecture
 
