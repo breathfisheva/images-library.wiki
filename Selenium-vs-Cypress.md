@@ -54,5 +54,12 @@ Cypress, on the other hand, is a complete framework. You install it and start wr
 ## Programming language
 <img src="https://user-images.githubusercontent.com/24584325/66696411-67de9700-ecfe-11e9-801e-952fe8771591.png" width="600" />
 
-## 
+## Synchronization and Asynchronization
+#### Cypress
+Cypress is asynchronous and relies on timeouts to know when to stop waiting on an app to get into the expected state. Timeouts can be configured globally, or on a per-command basis.
+
+#### Selenium
+Need write the wait function manually.
+
 reference: https://www.xenovation.com/blog/software-testing/cypress-vs-selenium
+
