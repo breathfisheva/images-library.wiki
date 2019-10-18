@@ -1,13 +1,18 @@
-[1. Step 1 Configuration](#step-1---config-ssh-config-file)  
+## Agenda
+
+[1. Architecture](#Architecture)  
 
 [2. Synthetic vs Native Events](#Synthetic-vs-Native-Events)
 
+[3. Test Pyramid ](#Test-Pyramid )
 
+[4. Library vs Framework](#Library-vs-Framework)
 
-## Step 1 - Config ssh config File
+[5. Programming language](#Programming-language)
 
-## Step 2 - Intall Postgresql
+[6. Synchronization and Asynchronization](#Synchronization-and-Asynchronization)
 
+---
 
 ## Architecture
 #### Selenium Basic Architecture
@@ -29,12 +34,18 @@ Unlike the selenium, the test code , application is both run in the browsers. so
 
 <img src="https://user-images.githubusercontent.com/24584325/66626040-54153100-ec29-11e9-8134-a1527709665d.png" width="300" />
 
+<br/>
+<br/>
+
 ## Synthetic vs Native Events
 #### Selenium
 support both synthetic events and native events.
 
 #### Cypress
 Cypress only supports synthetic events. Since it is running in the browser, Cypress allows the testing developers to test all the functions you can execute in the browser's JavaScript runtime.
+
+<br/>
+<br/>
 
 ## Test Pyramid 
 Selenium works in the UI part of the pyramid. Cypress is there as well, but Cypress is also very good in Integration tests and unit testing.
@@ -49,6 +60,9 @@ API this scenario we won’t be able to test in reality.
 3. UI testing
 >  UI tests are the one executed against deployed, configured and working web application. They are slow and flaky, thus they are limited in number. 
 
+<br/>
+<br/>
+
 ## Library vs Framework
 #### Selenium is a library
 selenium can be bundle with any framework/tool.
@@ -62,8 +76,16 @@ Cypress, on the other hand, is a complete framework. You install it and start wr
 - Sinon is famous JavaScript mocking library that provides mocks, stubs, and spies; 
 - Sinon-Chai brings Chai assertions on stubs and spies.
 
+
+<br/>
+<br/>
+
 ## Programming language
 <img src="https://user-images.githubusercontent.com/24584325/66696411-67de9700-ecfe-11e9-801e-952fe8771591.png" width="600" />
+
+
+<br/>
+<br/>
 
 ## Synchronization and Asynchronization
 #### Cypress
@@ -72,5 +94,8 @@ Cypress is asynchronous and relies on timeouts to know when to stop waiting on a
 #### Selenium
 Need write the wait function manually.
 
-reference: https://www.xenovation.com/blog/software-testing/cypress-vs-selenium
+```
+reference: 
+https://www.xenovation.com/blog/software-testing/cypress-vs-selenium
+```
 
