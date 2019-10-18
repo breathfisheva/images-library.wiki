@@ -1,11 +1,11 @@
 ## Architecture
 #### Selenium Basic Architecture
-Separate to 3 parts , these 3 parts run different in processes, they communicate through network.
 
-Test code, which is typically running in one process, the browserdriver run in a custom addition process , which 
-is outside of the browser and outside of the test code. They communicate through network.
+The **browser webdriver** work as a server, 
+the **test code** and **browser webdriver** communicate using Json Wire Protocol through HTTP.  
+then the **browser webdriver** convert the code to the command which can be recognized by different **real browsers** and send the command to **real browsers ** through HTTP.
 
-![image](https://user-images.githubusercontent.com/24584325/66625718-05b36280-ec28-11e9-99d8-cbb8c42d3de3.png)
+![image](https://user-images.githubusercontent.com/24584325/67061932-6694ea80-f194-11e9-9107-95745063452d.png)
 
 ##### example 
 <img src="https://user-images.githubusercontent.com/24584325/66632621-7ca62680-ec3b-11e9-9158-91d218e87814.png" width="500" />
