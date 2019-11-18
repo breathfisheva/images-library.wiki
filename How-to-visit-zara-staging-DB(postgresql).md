@@ -13,19 +13,17 @@
 open the .ssh/config file , and add the following text:
 ```
   Host omnisaas-admin
-  Hostname 139.224.110.46 
+  Hostname xxx.xxx.xxx.xx 
   User wcladmin
-  Port 40022
+  Port xxxxx
 ```
 <br/>
 
 ### Step 2 - Intall And Configure Postgresql
 1. install the GUI for postgresql from https://www.postgresql.org/
 2. configure the postgresql after installing successfully
-```
-172.16.1.227. (change to 172.16.5.249)
-db: dmp, user: dmp, pass: xEEk03WSEMPHXlOj, port: 5435
-```
+
+
 - <img src="https://user-images.githubusercontent.com/24584325/66535574-9a489280-eb4c-11e9-9264-e7a706c31ee2.png" width="400">
 - <img src="https://user-images.githubusercontent.com/24584325/66535792-5b670c80-eb4d-11e9-83b2-bbce747f3d26.png"
 width="400">
@@ -37,7 +35,7 @@ width="400">
 ### Step 3 - Connect To Postgresql
 1. open the terminal, and type 
 ```
-ssh -L 5435:172.16.1.227:5435 omnisaas-admin
+ssh -L 5435:xxx.xx.x.xxx:5435 saas-admin
 ```
 2. open the website 
 ```
