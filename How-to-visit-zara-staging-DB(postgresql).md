@@ -27,7 +27,7 @@ open the .ssh/config file , and add the following text:
 - <img src="https://user-images.githubusercontent.com/24584325/66535574-9a489280-eb4c-11e9-9264-e7a706c31ee2.png" width="400">
 - <img src="https://user-images.githubusercontent.com/24584325/66535792-5b670c80-eb4d-11e9-83b2-bbce747f3d26.png"
 width="400">
-- <img src="https://user-images.githubusercontent.com/24584325/66535800-63bf4780-eb4d-11e9-9bbc-04d7a27241d6.png" width="400">
+- 
 - <img src="https://user-images.githubusercontent.com/24584325/66535803-691c9200-eb4d-11e9-8b0f-fc7f5c619370.png" width="400">
 
 <br/>
