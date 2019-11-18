@@ -28,7 +28,7 @@ open the .ssh/config file , and add the following text:
 - <img src="https://user-images.githubusercontent.com/24584325/66535792-5b670c80-eb4d-11e9-83b2-bbce747f3d26.png"
 width="400">
 - 
-- <img src="https://user-images.githubusercontent.com/24584325/66535803-691c9200-eb4d-11e9-8b0f-fc7f5c619370.png" width="400">
+
 
 <br/>
 
