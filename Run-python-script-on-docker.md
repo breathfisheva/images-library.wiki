@@ -50,8 +50,11 @@ This command is structured as follows:
 * docker build is the command to build a Docker image from a Dockerfile
 * -t takacsmark/alpine-smarter:1.0 defines the tag (hence -t) of the image, which will be basically the name of the image .
 * please note the . (dot) at the end of the line. You need to specify the directory where docker build should be looking for a Dockerfile. Therefore . tells docker build to look for the file in the current directory.
+
 3.查看docker镜像是否安装成功
-docker image ls
-3.Starting the container
- docker run -it --rm --name my-running-app friendlyhello
+> docker image ls
+
+4.Starting the container
+> docker run -it --rm --name my-running-app friendlyhello
+
 https://www.yinyubo.cn/?p=234/mip 
